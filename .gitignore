@@ -1,0 +1,8 @@
+Config/
+Database/
+Storage/
+Backups/
+Logs/
+Temp/
+**/node_modules/
+**/dist/

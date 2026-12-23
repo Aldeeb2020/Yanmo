@@ -1,0 +1,6 @@
+* text=auto
+*.sql text eol=lf
+*.cmd text eol=crlf
+*.mts text eol=lf
+*.ts text eol=lf
+*.mjs text eol=lf

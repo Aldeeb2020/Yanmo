@@ -1,0 +1,11 @@
+.local/
+data/
+node_modules/
+dist/
+scratch/
+*.log
+*.db*
+*.ymb
+.env*
+yanmu/**/*.mjs
+!yanmu/vendor/bidi.mjs

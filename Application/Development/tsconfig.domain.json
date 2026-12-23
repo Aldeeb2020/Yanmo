@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "target": "ES2023",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "types": [
+      "node"
+    ],
+    "skipLibCheck": true,
+    "rootDir": "domain",
+    "outDir": "yanmu",
+    "noEmitOnError": true
+  },
+  "include": [
+    "domain/**/*.mts", "domain/**/*.d.ts"
+  ]
+}
